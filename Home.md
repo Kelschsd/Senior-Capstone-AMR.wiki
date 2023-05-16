@@ -27,4 +27,4 @@ Images of the completed project as it was at the expo and also shown below.
 [![Video of Communication Test](https://img.youtube.com/vi/tsvAJQEsjIY/maxresdefault.jpg)](https://youtu.be/tsvAJQEsjIY)
 
 ## Movement Demonstration
-[![Video Demo HAAMR Movement](https://img.youtube.com/vi/EDyDBbjhro/maxresdefault.jpg)](https://youtube.com/shorts/NEDyDBbjhro?feature=share)
+[![Video Demo HAAMR Movement](https://img.youtube.com/vi/NEDyDBbjhro/maxresdefault.jpg)](https://www.youtube.com/shorts/NEDyDBbjhro)
